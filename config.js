@@ -4,7 +4,7 @@
 // ============================================================
 
 // Número de WhatsApp con código de país, sin "+", sin espacios. Ej.: "59171234567"
-const WHATSAPP = "591XXXXXXXX";
+const WHATSAPP = "59175431224";
 
 const REDES = {
   youtube: "https://www.youtube.com/@estructucivil",
