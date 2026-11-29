@@ -7,20 +7,20 @@
   <meta name="description" content="Asesoría en prácticas, proyectos de Estructuras y programas en Python y Excel VBA para estudiantes de Ingeniería Civil. Recursos gratis para descargar.">
   <meta property="og:title" content="EstructuCiv · Ingeniería estructural para estudiantes">
   <meta property="og:description" content="Asesoría, proyectos y programas en Python / Excel VBA. Recursos gratis.">
-  <meta property="og:image" content="logo_600.jpg">
+  <meta property="og:image" content="logo_600.jpg?v=2">
   <meta name="theme-color" content="#0B2545">
-  <link rel="icon" href="favicon.png">
+  <link rel="icon" href="favicon.png?v=2">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="estilos.css">
+  <link rel="stylesheet" href="estilos.css?v=2">
 </head>
 <body>
 
 <header class="cabecera">
   <div class="contenedor cabecera__fila">
     <a href="#inicio" class="marca">
-      <img src="logo.png" alt="" width="40" height="40">
+      <img src="logo.png?v=2" alt="" width="40" height="40">
       <span>Estructu<b>Civ</b></span>
     </a>
     <nav class="menu" aria-label="Secciones">
@@ -58,7 +58,7 @@
         </ul>
       </div>
       <div class="portada__imagen">
-        <img src="logo_600.jpg" alt="Logo de EstructuCiv: edificio deformado por sismo" width="600" height="600">
+        <img src="logo_600.jpg?v=2" alt="Logo de EstructuCiv: edificio deformado por sismo" width="600" height="600">
       </div>
     </div>
   </section>
@@ -68,6 +68,22 @@
     <div class="contenedor">
       <p class="sobretitulo sobretitulo--azul">Servicios</p>
       <h2>¿En qué te ayudo?</h2>
+
+      <article class="destacado">
+        <div class="destacado__texto">
+          <span class="destacado__etiqueta">Mención Estructuras</span>
+          <h3>Asesoría en perfil y proyecto de grado</h3>
+          <p>Te acompaño desde la elección del tema hasta la defensa, con revisiones en cada etapa para que domines tu proyecto y lo presentes con seguridad.</p>
+          <a class="boton boton--amarillo" data-wa="Hola EstructuCiv, necesito asesoría para mi (perfil / proyecto) de grado en la mención Estructuras. Mi tema es..." href="#">Consultar por mi proyecto de grado →</a>
+        </div>
+        <ul class="destacado__lista">
+          <li><b>Perfil de grado:</b> tema, objetivos, alcance y metodología</li>
+          <li><b>Análisis y diseño estructural</b> con ETABS, SAP2000 y SAFE</li>
+          <li><b>Memoria de cálculo y planos</b> en AutoCAD y Revit</li>
+          <li><b>Preparación para la defensa:</b> presentación y posibles preguntas</li>
+        </ul>
+      </article>
+
       <div class="tarjetas">
         <article class="tarjeta">
           <div class="tarjeta__icono">📐</div>
@@ -75,8 +91,8 @@
           <p>Resolución explicada paso a paso, con cada fórmula y unidad justificada, para que puedas defenderla.</p>
           <ul class="lista">
             <li>Estática y Resistencia de Materiales</li>
-            <li>Análisis Estructural I y II</li>
-            <li>Hormigón (Concreto) Armado</li>
+            <li>Hormigón Armado I y II</li>
+            <li>Estructuras Metálicas y de Madera</li>
           </ul>
           <a class="enlace-wa" data-wa="Hola EstructuCiv, necesito asesoría con una práctica de (materia). La entrega es el (fecha)." href="#">Pedir cotización →</a>
         </article>
@@ -86,8 +102,8 @@
           <p>Proyectos completos de diseño estructural: análisis de cargas, predimensionamiento, diseño y detallado.</p>
           <ul class="lista">
             <li>Memoria de cálculo ordenada</li>
-            <li>Diseño de vigas, losas y columnas</li>
-            <li>Verificación con ACI 318-19</li>
+            <li>Modelado en ETABS, SAP2000 y SAFE</li>
+            <li>Planos en AutoCAD y Revit</li>
           </ul>
           <a class="enlace-wa" data-wa="Hola EstructuCiv, quiero cotizar un proyecto de (materia). La entrega es el (fecha)." href="#">Pedir cotización →</a>
         </article>
@@ -102,6 +118,32 @@
           </ul>
           <a class="enlace-wa" data-wa="Hola EstructuCiv, necesito un programa en (Python / Excel VBA) para..." href="#">Pedir cotización →</a>
         </article>
+      </div>
+
+      <div class="cobertura">
+        <div class="cobertura__grupo">
+          <h3>Materias</h3>
+          <ul class="chips">
+            <li>Estática</li>
+            <li>Resistencia de Materiales</li>
+            <li>Hormigón Armado I</li>
+            <li>Hormigón Armado II</li>
+            <li>Estructuras Metálicas</li>
+            <li>Estructuras de Madera</li>
+          </ul>
+        </div>
+        <div class="cobertura__grupo">
+          <h3>Programas</h3>
+          <ul class="chips chips--programas">
+            <li>ETABS</li>
+            <li>SAP2000</li>
+            <li>SAFE</li>
+            <li>AutoCAD</li>
+            <li>Revit</li>
+            <li>Python</li>
+            <li>Excel VBA</li>
+          </ul>
+        </div>
       </div>
 
       <div class="pasos">
@@ -178,7 +220,7 @@
   <symbol id="wa" viewBox="0 0 32 32"><path fill="currentColor" d="M16 3C9 3 3.3 8.7 3.3 15.7c0 2.4.7 4.7 1.9 6.6L3 29l6.9-2.2c1.8 1 3.9 1.6 6.1 1.6 7 0 12.7-5.7 12.7-12.7S23 3 16 3Zm0 23.1c-2 0-3.9-.6-5.5-1.6l-.4-.2-4.1 1.3 1.3-4-.3-.4a10.4 10.4 0 0 1-1.7-5.6C5.3 9.9 10.1 5.2 16 5.2s10.6 4.7 10.6 10.5S21.9 26.1 16 26.1Zm5.8-7.8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.6 8.6 0 0 1-4.3-3.7c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4s-1 1-1 2.5 1.1 2.9 1.2 3.1 2.1 3.3 5.2 4.6c1.9.8 2.7.9 3.6.7.6-.1 1.9-.8 2.1-1.5s.3-1.3.2-1.5c0-.2-.3-.2-.6-.4Z"/></symbol>
 </svg>
 
-<script src="config.js"></script>
-<script src="app.js"></script>
+<script src="config.js?v=2"></script>
+<script src="app.js?v=2"></script>
 </body>
 </html>
